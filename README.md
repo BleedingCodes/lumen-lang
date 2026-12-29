@@ -1,5 +1,7 @@
 # lumen-lang
 
+# *DISCLOSURE: MADE WITH AI*
+
 A small but complete programming language implemented in Python. Lumen has its
 own syntax, compiles to bytecode, and runs on a stack-based virtual machine —
 all written from scratch in pure Python with no dependencies.
@@ -234,15 +236,6 @@ The parser uses recursive descent with explicit precedence-climbing methods
 handles one precedence level and calls the next — standard, readable, and
 easy to extend with new operators or precedence levels.
 
----
-
-## Built by MainbyteLabs
-
-Python tooling for electronics labs, hardware shops, and Linux-based tech teams — developed with AI, directed and tested by a working electronics technician.
-
-[MainbyteLabs](https://github.com/MR-MainbyteLabs) ·
-[LinkedIn](https://linkedin.com/in/michael-rivera-c0ding) ·
-mr.mainbytelabs@gmail.com
 
 ---
 
